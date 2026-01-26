@@ -1,0 +1,225 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About">
+  <section class="about-hero section">
+    <div class="container">
+      <p class="section-tag code-text">&gt; about.me</p>
+      <h1>About John Whitlock</h1>
+      <p class="hero-intro">
+        Founder of Points Beyond | Senior IT strategist and enterprise architecture leader
+        with 15+ years driving transformation, operational excellence, and mission readiness.
+      </p>
+    </div>
+  </section>
+
+  <section class="about-content section">
+    <div class="container">
+      <div class="content-grid">
+        <div class="main-content">
+          <h2>Background</h2>
+          <p>
+            I'm a senior IT strategist and enterprise architecture leader with over 15 years
+            of experience driving transformation, operational excellence, and mission readiness
+            across the defense, security, and justice sectors.
+          </p>
+
+          <p>
+            My career has been defined by a proven track record of delivering measurable outcomes.
+            I've saved $17M through operational strategy initiatives, consolidated enterprise data
+            into the Navy's first Business Enterprise Architecture, and guided modernization efforts
+            that improved efficiency, readiness, and decision-making at the executive level.
+          </p>
+
+          <h2>What I Do</h2>
+          <ul class="list-styled">
+            <li>Align IT and business strategy through actionable roadmaps</li>
+            <li>Design and implement enterprise architecture and portfolio management solutions</li>
+            <li>Drive process optimization across complex organizations</li>
+            <li>Deliver data analytics and executive reporting for mission-critical decisions</li>
+            <li>Lead large-scale digital transformation and modernization in government environments</li>
+          </ul>
+
+          <h2>Credentials</h2>
+          <div class="credentials">
+            <span class="tag">Top Secret Cleared</span>
+            <span class="tag">MPP Georgetown University</span>
+            <span class="tag">DAWIA Certified</span>
+            <span class="tag">SAP Business Integration</span>
+          </div>
+
+          <h2>Points Beyond</h2>
+          <p>
+            As founder of Points Beyond, I'm now channeling my expertise into helping organizations
+            navigate the rapidly evolving landscape of AI and lead generation. I bring the same
+            strategic discipline and results-focused approach that has defined my career in
+            government technology leadership.
+          </p>
+        </div>
+
+        <aside class="sidebar">
+          <div class="card">
+            <h3>Connect</h3>
+            <p>Looking for a results-focused leader to advance your mission?</p>
+            <a href="https://linkedin.com/in/johnhwhitlock" target="_blank" rel="noopener" class="btn btn-primary">
+              View LinkedIn Profile
+            </a>
+          </div>
+
+          <div class="card">
+            <h3>Key Achievements</h3>
+            <ul class="achievement-list">
+              <li>
+                <span class="achievement-value">$17M</span>
+                <span class="achievement-label">Saved through operational strategy</span>
+              </li>
+              <li>
+                <span class="achievement-value">15+</span>
+                <span class="achievement-label">Years of IT leadership</span>
+              </li>
+              <li>
+                <span class="achievement-value">First</span>
+                <span class="achievement-label">Navy Business Enterprise Architecture</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Sectors</h3>
+            <div class="sector-tags">
+              <span class="tag">Defense</span>
+              <span class="tag">Security</span>
+              <span class="tag">Justice</span>
+              <span class="tag">Government</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .about-hero {
+    text-align: center;
+    padding-bottom: var(--space-lg);
+  }
+
+  .section-tag {
+    margin-bottom: var(--space-md);
+  }
+
+  .hero-intro {
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: var(--space-lg) auto 0;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: var(--space-xl);
+    align-items: start;
+  }
+
+  .main-content h2 {
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-md);
+    font-size: 1.5rem;
+  }
+
+  .main-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .main-content p {
+    margin-bottom: var(--space-md);
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+
+  .list-styled {
+    margin: var(--space-md) 0;
+  }
+
+  .list-styled li {
+    color: var(--color-text-muted);
+    font-size: 1.05rem;
+  }
+
+  .credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+  }
+
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    position: sticky;
+    top: 100px;
+  }
+
+  .sidebar .card {
+    padding: var(--space-lg);
+  }
+
+  .sidebar h3 {
+    margin-bottom: var(--space-md);
+    font-size: 1.1rem;
+  }
+
+  .sidebar p {
+    font-size: 0.95rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .achievement-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .achievement-list li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .achievement-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+
+  .achievement-label {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+
+  .sector-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+  }
+
+  @media (max-width: 1024px) {
+    .content-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      position: static;
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+
+    .sidebar .card {
+      flex: 1;
+      min-width: 280px;
+    }
+  }
+</style>
