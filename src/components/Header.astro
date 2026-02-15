@@ -20,6 +20,11 @@ const currentPath = Astro.url.pathname;
       <span></span>
       <span></span>
     </button>
+  
+        <div class="ai-status">
+        <span class="status-dot"></span>
+        <span class="status-text">AI DISPATCH: ACTIVE</span>
+    </div>  
 
     <ul class="nav-links">
       {navLinks.map(link => (
@@ -31,7 +36,38 @@ const currentPath = Astro.url.pathname;
             {link.label}
           </a>
         </li>
-      ))}
+      ))}.ai-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: rgba(0, 255, 128, 0.05);
+    border: 1px solid rgba(0, 255, 128, 0.2);
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #00ff80; /* A clean, techy emerald green */
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #00ff80;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00ff80;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(0.95); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(0.95); opacity: 0.7; }
+  }
+
+  @media (max-width: 600px) {
+    .ai-status { display: none; } /* Hide on small mobile to save space */
+  }
     </ul>
   </nav>
 </header>
@@ -154,6 +190,38 @@ const currentPath = Astro.url.pathname;
     .nav-links.open {
       display: flex;
     }
+  }
+    .ai-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: rgba(0, 255, 128, 0.05);
+    border: 1px solid rgba(0, 255, 128, 0.2);
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #00ff80;
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #00ff80;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00ff80;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(0.95); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(0.95); opacity: 0.7; }
+  }
+
+  @media (max-width: 768px) {
+    .ai-status { display: none; }
   }
 </style>
 
